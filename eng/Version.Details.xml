@@ -3,13 +3,13 @@
   <ProductDependencies>
   </ProductDependencies>
   <ToolsetDependencies>
-    <Dependency Name="Microsoft.DotNet.Arcade.Sdk" Version="12.0.0-beta.26556.2">
+    <Dependency Name="Microsoft.DotNet.Arcade.Sdk" Version="12.0.0-beta.26577.1">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>bd945b47c51da25b17dde4e8e0f8066ad001d05f</Sha>
+      <Sha>a41280025cf493207b2c676e03ff5e4f1ce17683</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.Build.Tasks.Installers" Version="12.0.0-beta.26556.2">
+    <Dependency Name="Microsoft.DotNet.Build.Tasks.Installers" Version="12.0.0-beta.26577.1">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>bd945b47c51da25b17dde4e8e0f8066ad001d05f</Sha>
+      <Sha>a41280025cf493207b2c676e03ff5e4f1ce17683</Sha>
     </Dependency>
   </ToolsetDependencies>
 </Dependencies>
